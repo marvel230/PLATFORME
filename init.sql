@@ -1,0 +1,9 @@
+
+CREATE TABLE IF NOT EXISTS plaintes(
+id SERIAL PRIMARY KEY,
+name TEXT,
+type TEXT,
+commissariat TEXT,
+description TEXT,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
